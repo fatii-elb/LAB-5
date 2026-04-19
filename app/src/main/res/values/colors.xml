@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (Main Brand Colors) -->
+    <color name="primary_color">#2196F3</color>          <!-- Modern Blue -->
+    <color name="primary_dark">#1976D2</color>           <!-- Darker Blue -->
+    <color name="accent_color">#FF6F00</color>           <!-- Orange Accent -->
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background_light">#F5F5F5</color>       <!-- Light Gray -->
+    <color name="background_white">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>           <!-- Dark text -->
+    <color name="text_secondary">#757575</color>         <!-- Medium gray text -->
+    <color name="text_hint">#BDBDBD</color>              <!-- Light gray hint -->
+    <color name="tab_text_inactive">#B3E5FC</color>       <!-- Light blue for inactive tabs -->
+
+    <!-- Interactive Colors -->
+    <color name="ripple_color">#E3F2FD</color>           <!-- Light blue ripple -->
+    <color name="button_color">#2196F3</color>           <!-- Button blue -->
+    <color name="button_pressed">#1976D2</color>         <!-- Pressed state -->
+
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="info_blue">#2196F3</color>
+</resources>
